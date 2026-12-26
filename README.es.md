@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
+> [!TIP]
+> **[Probar ejemplos gratis](EXAMPLES.md) · [Comparar 7 herramientas Pro](https://sebguo.github.io/agent-skills/#pro)**  
+> [Contrastar varias versiones del CV · 14,99 USD](https://www.agensi.io/skills/evidence-first-resume-pro?utm_source=gh_fintechagentskills_2)
+
 Elige una tarea entre ocho colecciones. Los enlaces llevan a las instrucciones originales en inglés. Los ejemplos usan datos ficticios.
 
 [Panel de tendencias](https://sebguo.github.io/agent-skills/trends/) · [Sebastian Guo](https://sebguo.github.io/)
