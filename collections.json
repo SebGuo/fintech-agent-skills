@@ -1,0 +1,76 @@
+{
+  "resume-receipts": {
+    "title": "Resume Receipts",
+    "skills": [
+      "career-consistency-auditor",
+      "career-evidence-register",
+      "fintech-hiring-manager-review",
+      "executive-resume-editor",
+      "cv-plain-english"
+    ]
+  },
+  "web3-to-fintech": {
+    "title": "Web3 to Fintech",
+    "skills": [
+      "exchange-business-metrics",
+      "crypto-resume-writer",
+      "crypto-to-fintech-translator",
+      "web3-commercial-storytelling"
+    ]
+  },
+  "portfolio-preflight": {
+    "title": "Portfolio Preflight",
+    "skills": [
+      "github-portfolio-qa",
+      "workflow-isolation"
+    ]
+  },
+  "skill-stress-test": {
+    "title": "Skill Stress Test",
+    "skills": [
+      "agent-skill-architect",
+      "agent-skill-quality-auditor",
+      "agent-skill-conflict-detector",
+      "agent-skill-benchmark-lab",
+      "agent-skill-lifecycle-manager"
+    ]
+  },
+  "search-passport": {
+    "title": "Search Passport",
+    "skills": [
+      "global-search-radar",
+      "personal-entity-builder",
+      "recruiter-search-optimiser",
+      "ai-citation-auditor",
+      "github-discovery-engine",
+      "agent-skill-visibility-tracker",
+      "search-passport"
+    ]
+  },
+  "caseforge": {
+    "title": "CaseForge",
+    "skills": [
+      "caseforge",
+      "dashboard-foundry",
+      "thesis-to-portfolio"
+    ]
+  },
+  "growth-autopsy": {
+    "title": "Growth Autopsy",
+    "skills": [
+      "growth-autopsy",
+      "budget-surgeon",
+      "retention-lab",
+      "offer-or-noise",
+      "launch-commander",
+      "vendor-negotiator"
+    ]
+  },
+  "career-os": {
+    "title": "Career OS",
+    "skills": [
+      "portfolio-builder",
+      "career-os"
+    ]
+  }
+}

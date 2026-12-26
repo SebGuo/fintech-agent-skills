@@ -9,3 +9,7 @@ Set environment to a shared model, tools and budget identifier. Record run numbe
 Run `python3 tests/compare.py baseline.json candidate.json`. Exit 2 blocks critical candidate errors, 1 flags regression or no matched pairs. Exit 0 means no observed regression on matched rows only. Inspect coverage separately.
 
 中文说明：先运行离线检查。分别生成两份记录，在相同环境中独立执行，人工按预期结果评分。边界题附上原题，反例按目标技能评分。未测行删除，关键错误阻断发布。结果只适用于已配对样本。
+
+## Collection inventory
+
+Run `python3 tests/inventory.py` to check unique membership or pass a parent directory containing the eight standalone checkouts to compare their instructions too.

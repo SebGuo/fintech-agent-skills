@@ -4,7 +4,7 @@
 
 By [Sebastian Guo](https://sebguo.github.io/profile/) · [Skill guide](https://sebguo.github.io/agent-skills/) · [LinkedIn](https://www.linkedin.com/in/sebastian-guo/)
 
-16 lightweight agent skills for fintech candidates and people building AI workflows. Check an acquisition claim, turn exchange work into a payments CV, or test whether an agent respects a draft-only request.
+34 agent skills in eight collections for career materials, product growth, international discovery and AI evaluation. Check an acquisition claim, turn exchange work into a payments CV, or test whether an agent respects a draft-only request.
 
 ## Pick a standalone collection
 
@@ -14,8 +14,12 @@ By [Sebastian Guo](https://sebguo.github.io/profile/) · [Skill guide](https://s
 | [Web3 to Fintech](https://github.com/SebGuo/web3-to-fintech) | 4 | 80 people traded. How many paid? |
 | [Portfolio Preflight](https://github.com/SebGuo/portfolio-preflight) | 2 | The build passed. What did the recruiter see? |
 | [Skill Stress Test](https://github.com/SebGuo/skill-stress-test) | 5 | Both agents scored 80%. Which one would you ship? |
+| [Search Passport](https://github.com/SebGuo/search-passport) | 7 | Can a recruiter find the same person in two markets? |
+| [CaseForge](https://github.com/SebGuo/caseforge) | 3 | What can you show without sharing the original files? |
+| [Growth Autopsy](https://github.com/SebGuo/growth-autopsy) | 6 | Did the funnel break or did the audience change? |
+| [Career OS](https://github.com/SebGuo/career-os) | 2 | Which evidence belongs on each career page? |
 
-The original bundle remains available below. If you already installed all 16 skills, skip the individual installs.
+The [inventory](collections.json) counts each skill once. Choose the bundle or the standalone collections to avoid duplicate installs.
 
 **Try one question** → “Of 200 registrations, 80 traded and 60 paid fees. Can I claim 40% paid activation?”
 
@@ -53,6 +57,37 @@ For a CV review, start with **Career Evidence Register**, then **Crypto to Finte
 - [Skill Conflict Detector](skills/agent-skill-conflict-detector/SKILL.md) — Compare overlapping agent skills and resolve routing conflicts
 - [Skill Benchmark Lab](skills/agent-skill-benchmark-lab/SKILL.md) — Benchmark a skill against a baseline with paired trials
 - [Skill Lifecycle Manager](skills/agent-skill-lifecycle-manager/SKILL.md) — Plan skill releases, migration and rollback
+
+
+### Search Passport
+
+- [global-search-radar](skills/global-search-radar/SKILL.md) — Compare search results across markets
+- [personal-entity-builder](skills/personal-entity-builder/SKILL.md) — Resolve namesakes and public profile links
+- [recruiter-search-optimiser](skills/recruiter-search-optimiser/SKILL.md) — Map job queries to evidence
+- [ai-citation-auditor](skills/ai-citation-auditor/SKILL.md) — Distinguish mentions from supported citations
+- [github-discovery-engine](skills/github-discovery-engine/SKILL.md) — Explain a repository with a working example
+- [agent-skill-visibility-tracker](skills/agent-skill-visibility-tracker/SKILL.md) — Measure views, clicks and adoption separately
+- [search-passport](skills/search-passport/SKILL.md) — Plan and verify a multilingual search rollout
+
+### CaseForge
+
+- [caseforge](skills/caseforge/SKILL.md) — Turn work notes into a defensible business case
+- [dashboard-foundry](skills/dashboard-foundry/SKILL.md) — Design KPI dashboards with testable totals
+- [thesis-to-portfolio](skills/thesis-to-portfolio/SKILL.md) — Separate thesis results from later extensions
+
+### Growth Autopsy
+
+- [growth-autopsy](skills/growth-autopsy/SKILL.md) — Diagnose funnel losses and changes in customer mix
+- [budget-surgeon](skills/budget-surgeon/SKILL.md) — Allocate limited spend by marginal contribution
+- [retention-lab](skills/retention-lab/SKILL.md) — Build retention cohorts with fair observation windows
+- [offer-or-noise](skills/offer-or-noise/SKILL.md) — Test whether a promotion adds profitable sales
+- [launch-commander](skills/launch-commander/SKILL.md) — Plan launch dependencies and readiness gates
+- [vendor-negotiator](skills/vendor-negotiator/SKILL.md) — Compare supplier quotes and prepare negotiation options
+
+### Career OS
+
+- [portfolio-builder](skills/portfolio-builder/SKILL.md) — Curate a role-specific portfolio and reading order
+- [career-os](skills/career-os/SKILL.md) — Coordinate verified career updates across channels
 
 ## Check your copy
 

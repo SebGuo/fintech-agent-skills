@@ -4,7 +4,7 @@
 
 [Sebastian Guo](https://sebguo.github.io/zh/) 编写 · [技能目录与示例](https://sebguo.github.io/agent-skills/) · [LinkedIn](https://www.linkedin.com/in/sebastian-guo/)
 
-16 项独立技能，覆盖简历证据核查、交易所经验表达、作品集审查和技能开发。可以只选一项使用。
+八条产品线共 34 项独立技能，覆盖求职材料、金融科技、作品集、增长决策、搜索曝光和智能体评测。可以只选一项使用。
 
 ## 按需获取独立技能包
 
@@ -14,8 +14,12 @@
 | [Web3 to Fintech](https://github.com/SebGuo/web3-to-fintech/blob/main/README.zh-CN.md) | 4 | 80 人交易，有多少人真正付了手续费？ |
 | [Portfolio Preflight](https://github.com/SebGuo/portfolio-preflight/blob/main/README.zh-CN.md) | 2 | 构建通过了，招聘方看到的是哪一版？ |
 | [Skill Stress Test](https://github.com/SebGuo/skill-stress-test/blob/main/README.zh-CN.md) | 5 | 两个版本都拿了 80%，该发布哪个？ |
+| [Search Passport](https://github.com/SebGuo/search-passport/blob/main/README.zh-CN.md) | 7 | 不同市场的招聘者能找到同一个人吗？ |
+| [CaseForge](https://github.com/SebGuo/caseforge/blob/main/README.zh-CN.md) | 3 | 不公开原始资料，如何展示项目？ |
+| [Growth Autopsy](https://github.com/SebGuo/growth-autopsy/blob/main/README.zh-CN.md) | 6 | 转化下降，原因是流程还是人群变化？ |
+| [Career OS](https://github.com/SebGuo/career-os/blob/main/README.zh-CN.md) | 2 | 每份求职材料应该展示哪些证据？ |
 
-原版完整套装保留在下方。已安装全套的用户无需重复安装。
+[产品清单](collections.json)中的每项技能只计一次。总库和单独产品线使用相同的技能名，任选一种安装方式即可。
 
 **示例**　200 人注册，80 人交易，60 人支付手续费。能写成 40% 付费激活吗？
 
@@ -51,6 +55,37 @@
 - [Skill Conflict Detector](skills/agent-skill-conflict-detector/SKILL.md) — 处理技能之间的触发冲突
 - [Skill Benchmark Lab](skills/agent-skill-benchmark-lab/SKILL.md) — 用配对样本比较两个版本的表现
 - [Skill Lifecycle Manager](skills/agent-skill-lifecycle-manager/SKILL.md) — 规划版本升级、兼容迁移与回滚
+
+
+### Search Passport
+
+- [global-search-radar](skills/global-search-radar/SKILL.md) — 两个市场搜到，一个明确无结果，一个超时，覆盖率怎么算？
+- [personal-entity-builder](skills/personal-entity-builder/SKILL.md) — 两份相同简介能确认同名者链接吗？
+- [recruiter-search-optimiser](skills/recruiter-search-optimiser/SKILL.md) — 营销经理做过产品推广，如何匹配产品运营搜索？
+- [ai-citation-auditor](skills/ai-citation-auditor/SKILL.md) — AI 提到我却链接到同名分析师，算有效引用吗？
+- [github-discovery-engine](skills/github-discovery-engine/SKILL.md) — 安装命令的技能名过期了，如何修复仓库入口？
+- [agent-skill-visibility-tracker](skills/agent-skill-visibility-tracker/SKILL.md) — 20 次浏览和 3 次克隆，有多少安装？
+- [search-passport](skills/search-passport/SKILL.md) — 英文页指向西语页，西语页未回链，能通过多语验收吗？
+
+### CaseForge
+
+- [caseforge](skills/caseforge/SKILL.md) — 团队选择统一下载页，缺少转化数据，怎么写案例？
+- [dashboard-foundry](skills/dashboard-foundry/SKILL.md) — 两个区域转化分别为 1/2 和 9/98，总转化卡片是多少？
+- [thesis-to-portfolio](skills/thesis-to-portfolio/SKILL.md) — 小组论文三个情景，个人后续六项压力测试，怎么公开介绍？
+
+### Growth Autopsy
+
+- [growth-autopsy](skills/growth-autopsy/SKILL.md) — 两组转化率保持 20% 和 5%，第一组流量占比从八成降至四成，为什么下降？
+- [budget-surgeon](skills/budget-surgeon/SKILL.md) — 预算 100，必花 60，两个可选块各花 20，净增益为 8 和负 3，如何分？
+- [retention-lab](skills/retention-lab/SKILL.md) — 100 人中 80 人已满 30 天，其中 24 人在第 30 天回来，留存多少？
+- [offer-or-noise](skills/offer-or-noise/SKILL.md) — 随机两组各百人，成交 15 对 10，毛利 8 英镑，实验组成交均奖励 4 英镑，划算吗？
+- [launch-commander](skills/launch-commander/SKILL.md) — 两个独立任务各三小时，同一人只剩四小时，能否按时上线？
+- [vendor-negotiator](skills/vendor-negotiator/SKILL.md) — 甲报价 900 英镑另加 150 运费，乙包运 1000，条件相同怎么选？
+
+### Career OS
+
+- [portfolio-builder](skills/portfolio-builder/SKILL.md) — 运营岗作品集有已核实的容量决策、重复图表和私密报告，怎么排序？
+- [career-os](skills/career-os/SKILL.md) — 新职称仅获准更新简历和网站，社交档案仍是旧职称，如何同步？
 
 ## 测试与反馈
 
