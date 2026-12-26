@@ -2,6 +2,8 @@
 
 [简体中文](README.zh-CN.md) · [Worked examples](EXAMPLES.md) · [Routing cases](tests/routes.json)
 
+By [Sebastian Guo](https://sebguo.github.io/profile/) · [Skill guide](https://sebguo.github.io/agent-skills/) · [LinkedIn](https://www.linkedin.com/in/sebastian-guo/)
+
 16 lightweight agent skills for fintech candidates and people building AI workflows. Check an acquisition claim, turn exchange work into a payments CV, or test whether an agent respects a draft-only request.
 
 ## Pick a standalone collection

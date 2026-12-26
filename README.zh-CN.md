@@ -2,6 +2,8 @@
 
 [English](README.md) · [完整示例](EXAMPLES.md) · [测试用例](tests/routes.json)
 
+[Sebastian Guo](https://sebguo.github.io/zh/) 编写 · [技能目录与示例](https://sebguo.github.io/agent-skills/) · [LinkedIn](https://www.linkedin.com/in/sebastian-guo/)
+
 16 项独立技能，覆盖简历证据核查、交易所经验表达、作品集审查和技能开发。可以只选一项使用。
 
 ## 按需获取独立技能包
