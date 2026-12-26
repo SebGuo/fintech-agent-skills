@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
+> [!TIP]
+> **[無料の使用例](EXAMPLES.md) · [有料ツール7種を比較](https://sebguo.github.io/agent-skills/#pro)**  
+> [複数の履歴書を比較する · 14.99米ドル](https://www.agensi.io/skills/evidence-first-resume-pro?utm_source=gh_fintechagentskills_3)
+
 8 分野から目的に合うスキルを選べます。リンク先の手順書は英語です。例には架空のデータを使っています。
 
 [利用動向](https://sebguo.github.io/agent-skills/trends/) · [Sebastian Guo](https://sebguo.github.io/)
