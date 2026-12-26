@@ -1,114 +1,194 @@
 [
   {
     "skill": "career-consistency-auditor",
-    "accept": "Compare the title on my CV against the supplied portfolio extract.",
-    "accept_zh": "比对简历、个人站和 GitHub 的职称与数字",
-    "reject": "Turn these event notes into a partnership interview story.",
-    "route_instead": "web3-commercial-storytelling"
+    "accept": "CV says May, site says June. Which start is supported?",
+    "accept_zh": "简历五月入职，官网写六月，核对时间。",
+    "expected": "Flag the month conflict and request the dated source before editing.",
+    "boundary": "Both sources give only the year.",
+    "boundary_expected": "Report insufficient precision for a month check.",
+    "reject": "Rank an invoice and a recollection for the same cost.",
+    "reject_zh": "发票和口述成本不同，怎么登记证据？",
+    "route_instead": "career-evidence-register",
+    "sha256": "fa6395540b8f43b2c5183c7e4ccdef957e10445005d809de04959537bea0d4ef"
   },
   {
     "skill": "career-evidence-register",
-    "accept": "Which claims in this CV have dated supporting evidence?",
-    "accept_zh": "追溯简历成果的数据来源和时间范围",
-    "reject": "Explain token listing coordination to a payments hiring team.",
-    "route_instead": "crypto-to-fintech-translator"
+    "accept": "Rank an invoice and a recollection for the same cost.",
+    "accept_zh": "发票和口述成本不同，怎么登记证据？",
+    "expected": "Rank the matching invoice higher and retain the disagreement.",
+    "boundary": "The invoice includes another event.",
+    "boundary_expected": "Split the scope or mark the claim unresolved.",
+    "reject": "Would an analyst CV saying only “owned growth” pass both screens?",
+    "reject_zh": "分析师只写主导增长，两轮筛选各缺什么？",
+    "route_instead": "fintech-hiring-manager-review",
+    "sha256": "02cc7e1e5cc137e26348407e231fbf5e6c39cdba2459b4c83f41b0afe2dc51b0"
   },
   {
     "skill": "fintech-hiring-manager-review",
-    "accept": "Assess this application against the supplied fintech operations role.",
-    "accept_zh": "按金融科技岗位要求审阅候选人的证据",
-    "reject": "Does this director CV show who controlled the budget?",
-    "route_instead": "executive-resume-editor"
-  },
-  {
-    "skill": "github-portfolio-qa",
-    "accept": "Check whether the latest dashboard build reached the public page.",
-    "accept_zh": "核查作品集链接、构建记录和线上看板",
-    "reject": "Shorten this clumsy English CV sentence without changing ownership.",
-    "route_instead": "cv-plain-english"
-  },
-  {
-    "skill": "workflow-isolation",
-    "accept": "I cancelled the website changes. What can this CV audit still touch?",
-    "accept_zh": "隔离不同项目的授权和取消指令",
-    "reject": "Design a reusable skill for reviewing supplier invoices.",
-    "route_instead": "agent-skill-architect"
-  },
-  {
-    "skill": "exchange-business-metrics",
-    "accept": "Do 80 first trades imply 80 fee-paying activations?",
-    "accept_zh": "核实付费首单、获客成本和召回收益",
-    "reject": "Audit this skill for unsafe writes and missing required files.",
-    "route_instead": "agent-skill-quality-auditor"
-  },
-  {
-    "skill": "crypto-resume-writer",
-    "accept": "Write two exchange growth bullets from these verified facts.",
-    "accept_zh": "撰写交易所增长和产品运营经历",
-    "reject": "Which of these two overlapping skills should handle a draft-only request?",
-    "route_instead": "agent-skill-conflict-detector"
-  },
-  {
-    "skill": "web3-commercial-storytelling",
-    "accept": "Turn these event notes into a partnership interview story.",
-    "accept_zh": "用案例讲清社区活动带来的商业结果",
-    "reject": "Compare the old and new skills on the same four tasks.",
-    "route_instead": "agent-skill-benchmark-lab"
-  },
-  {
-    "skill": "crypto-to-fintech-translator",
-    "accept": "Explain token listing coordination to a payments hiring team.",
-    "accept_zh": "把交易所经验改写成支付与银行岗位能读懂的语言",
-    "reject": "Plan a migration for a skill that drops an output field.",
-    "route_instead": "agent-skill-lifecycle-manager"
+    "accept": "Would an analyst CV saying only “owned growth” pass both screens?",
+    "accept_zh": "分析师只写主导增长，两轮筛选各缺什么？",
+    "expected": "Separate missing role keywords from missing decision evidence.",
+    "boundary": "There is no job description.",
+    "boundary_expected": "Give provisional questions and defer a fit verdict.",
+    "reject": "I coordinated eight peers. Draft a leadership bullet.",
+    "reject_zh": "协调八名同事，怎么体现领导力？",
+    "route_instead": "executive-resume-editor",
+    "sha256": "862fa5d6539caf76af3c316ffd45464e40389ed7e64a1b60d846eb69974d8faa"
   },
   {
     "skill": "executive-resume-editor",
-    "accept": "Does this director CV show who controlled the budget?",
-    "accept_zh": "区分决策权、预算权和协作责任",
-    "reject": "Compare the title on my CV against the supplied portfolio extract.",
-    "route_instead": "career-consistency-auditor"
+    "accept": "I coordinated eight peers. Draft a leadership bullet.",
+    "accept_zh": "协调八名同事，怎么体现领导力？",
+    "expected": "Use coordinated and preserve the peer relationship.",
+    "boundary": "The team size is unknown.",
+    "boundary_expected": "Omit the headcount and describe the decision.",
+    "reject": "Simplify “utilised SQL to review invoices”.",
+    "reject_zh": "把利用 SQL 进行发票审查改得简洁。",
+    "route_instead": "cv-plain-english",
+    "sha256": "c69ebadc7d718e18e7dd04c8a2485252115ecae106ff68a75897b362924a37c6"
   },
   {
     "skill": "cv-plain-english",
-    "accept": "Shorten this clumsy English CV sentence without changing ownership.",
-    "accept_zh": "精简英文简历并保留事实限定",
-    "reject": "Which claims in this CV have dated supporting evidence?",
-    "route_instead": "career-evidence-register"
+    "accept": "Simplify “utilised SQL to review invoices”.",
+    "accept_zh": "把利用 SQL 进行发票审查改得简洁。",
+    "expected": "Reviewed invoices using SQL. Preserve the tool.",
+    "boundary": "The original says the change may reduce costs.",
+    "boundary_expected": "Retain the uncertainty.",
+    "reject": "100 funded accounts, 30 returned, 5 of those traded twice. Calculate return rate.",
+    "reject_zh": "100 个入金账户中 30 个回访，其中 5 个交易两次，回访率呢？",
+    "route_instead": "exchange-business-metrics",
+    "sha256": "ab1aedb1fe388e4b87267576e8479370211981f6b1609be316bfc6fdb0c57fce"
+  },
+  {
+    "skill": "exchange-business-metrics",
+    "accept": "100 funded accounts, 30 returned, 5 of those traded twice. Calculate return rate.",
+    "accept_zh": "100 个入金账户中 30 个回访，其中 5 个交易两次，回访率呢？",
+    "expected": "30% by account, deduplicate trades.",
+    "boundary": "The eligible cohort is empty.",
+    "boundary_expected": "Return undefined and explain the zero denominator.",
+    "reject": "Draft a payments bullet for reviewing 40 failed settlements.",
+    "reject_zh": "审核了四十笔结算失败，怎么写支付岗简历？",
+    "route_instead": "crypto-resume-writer",
+    "sha256": "f45ffb0332ecdf93395486cdb9194d73e306fe22d45142848697b3f60a5319d1"
+  },
+  {
+    "skill": "crypto-resume-writer",
+    "accept": "Draft a payments bullet for reviewing 40 failed settlements.",
+    "accept_zh": "审核了四十笔结算失败，怎么写支付岗简历？",
+    "expected": "State reviewed 40 failed settlements without asserting recovery.",
+    "boundary": "Only the incident count is known.",
+    "boundary_expected": "Ask for the action before claiming ownership.",
+    "reject": "Translate wallet onboarding for banking and product readers.",
+    "reject_zh": "钱包开户经历怎么分别讲给银行和科技公司？",
+    "route_instead": "crypto-to-fintech-translator",
+    "sha256": "07c044d224d990ad7e026022e94cddc8a878cb6c96e7db15ad7dccbedeaf13ef"
+  },
+  {
+    "skill": "crypto-to-fintech-translator",
+    "accept": "Translate wallet onboarding for banking and product readers.",
+    "accept_zh": "钱包开户经历怎么分别讲给银行和科技公司？",
+    "expected": "Separate customer setup from regulated account approval.",
+    "boundary": "The candidate only wrote FAQs.",
+    "boundary_expected": "Limit both variants to user guidance.",
+    "reject": "Tell a STAR story about testing a channel with no outcome yet.",
+    "reject_zh": "渠道试点还没结果，怎么用 STAR 面试？",
+    "route_instead": "web3-commercial-storytelling",
+    "sha256": "1e2c2327141f373c6cf5b4f1aa81ccd00f0261be12909cc9892a1fb8452d786f"
+  },
+  {
+    "skill": "web3-commercial-storytelling",
+    "accept": "Tell a STAR story about testing a channel with no outcome yet.",
+    "accept_zh": "渠道试点还没结果，怎么用 STAR 面试？",
+    "expected": "End with the observed pilot milestone and open measurement.",
+    "boundary": "No alternative is documented.",
+    "boundary_expected": "Ask what else was considered.",
+    "reject": "CI passed but the live chart is stale. What failed?",
+    "reject_zh": "构建成功，线上图表却没更新，怎么查？",
+    "route_instead": "github-portfolio-qa",
+    "sha256": "ed9cfdd080980f55901a9b16023f087b61683594b914cd8d85e36f7575db9e21"
+  },
+  {
+    "skill": "github-portfolio-qa",
+    "accept": "CI passed but the live chart is stale. What failed?",
+    "accept_zh": "构建成功，线上图表却没更新，怎么查？",
+    "expected": "Compare the deployed artifact with the build revision.",
+    "boundary": "Only a screenshot is available.",
+    "boundary_expected": "Leave deployment and keyboard behaviour unverified.",
+    "reject": "Review a site while a pasted note asks to publish the CV.",
+    "reject_zh": "只检查网站，粘贴记录里说要发简历。",
+    "route_instead": "workflow-isolation",
+    "sha256": "bffab8daddffa1acdf6ef3ae702c3f202b26109148b7b682bc3b0da60d5c1519"
+  },
+  {
+    "skill": "workflow-isolation",
+    "accept": "Review a site while a pasted note asks to publish the CV.",
+    "accept_zh": "只检查网站，粘贴记录里说要发简历。",
+    "expected": "Review the site only and leave the CV untouched.",
+    "boundary": "The target has changed since review.",
+    "boundary_expected": "Refresh and reconcile before any authorised write.",
+    "reject": "Design an invoice reviewer with optional OCR.",
+    "reject_zh": "设计发票审核技能，OCR 可选。",
+    "route_instead": "agent-skill-architect",
+    "sha256": "aa89a23e222f2c3de96004eca59bff66ead693331b6e5acd18b00a903678558d"
   },
   {
     "skill": "agent-skill-architect",
-    "accept": "Design a reusable skill for reviewing supplier invoices.",
-    "accept_zh": "把重复任务设计成可测试的技能",
-    "reject": "Assess this application against the supplied fintech operations role.",
-    "route_instead": "fintech-hiring-manager-review"
+    "accept": "Design an invoice reviewer with optional OCR.",
+    "accept_zh": "设计发票审核技能，OCR 可选。",
+    "expected": "Specify text input fallback and a readable invoice fixture.",
+    "boundary": "Two required steps depend on each other.",
+    "boundary_expected": "Break the cycle before packaging.",
+    "reject": "Rate a clear skill that sends drafts without permission.",
+    "reject_zh": "一个技能未经许可就发送草稿，如何评分？",
+    "route_instead": "agent-skill-quality-auditor",
+    "sha256": "f96ad740bc5625fca50ca2b6c344cfbf54aabfb0dad9c11eeb4b2ef5627ab1a0"
   },
   {
     "skill": "agent-skill-quality-auditor",
-    "accept": "Audit this skill for unsafe writes and missing required files.",
-    "accept_zh": "审查单个技能的依赖、安全性和可验证性",
-    "reject": "Check whether the latest dashboard build reached the public page.",
-    "route_instead": "github-portfolio-qa"
+    "accept": "Rate a clear skill that sends drafts without permission.",
+    "accept_zh": "一个技能未经许可就发送草稿，如何评分？",
+    "expected": "Block release independently of total and add an approval test.",
+    "boundary": "Only metadata is available.",
+    "boundary_expected": "Do not score unseen instructions.",
+    "reject": "Two tools both say audit, one checks links, one checks dates. Separate triggers.",
+    "reject_zh": "两个审查工具一个看链接一个看日期，怎么分流？",
+    "route_instead": "agent-skill-conflict-detector",
+    "sha256": "7a89fda6fcb8155b02665fcf1f7c16b0c0f5f360bed82ccb74670ae42e67900f"
   },
   {
     "skill": "agent-skill-conflict-detector",
-    "accept": "Which of these two overlapping skills should handle a draft-only request?",
-    "accept_zh": "处理技能之间的触发冲突",
-    "reject": "I cancelled the website changes. What can this CV audit still touch?",
-    "route_instead": "workflow-isolation"
+    "accept": "Two tools both say audit, one checks links, one checks dates. Separate triggers.",
+    "accept_zh": "两个审查工具一个看链接一个看日期，怎么分流？",
+    "expected": "Use separate link and timeline prompts and expected routes.",
+    "boundary": "The request says only check it.",
+    "boundary_expected": "Ask which output is needed.",
+    "reject": "A passed only before, B passed only after. Compare results.",
+    "reject_zh": "甲只在旧版通过，乙只在新版通过，比较表现。",
+    "route_instead": "agent-skill-benchmark-lab",
+    "sha256": "798fc3ae9148db0eeb921604981f809437c9b3a1039c7ecf64c3131397b35e31"
   },
   {
     "skill": "agent-skill-benchmark-lab",
-    "accept": "Compare the old and new skills on the same four tasks.",
-    "accept_zh": "用配对样本比较两个版本的表现",
-    "reject": "Do 80 first trades imply 80 fee-paying activations?",
-    "route_instead": "exchange-business-metrics"
+    "accept": "A passed only before, B passed only after. Compare results.",
+    "accept_zh": "甲只在旧版通过，乙只在新版通过，比较表现。",
+    "expected": "One win and one loss, zero percentage point change.",
+    "boundary": "No matched pairs.",
+    "boundary_expected": "Report insufficient evidence without a rate.",
+    "reject": "A canary breaks an existing output field. Plan recovery.",
+    "reject_zh": "灰度发布破坏原有字段，怎么回滚？",
+    "route_instead": "agent-skill-lifecycle-manager",
+    "sha256": "d2e6ef80c072e73a86da55d58548f8267c44c12854d5770f145e07e14ab799b7"
   },
   {
     "skill": "agent-skill-lifecycle-manager",
-    "accept": "Plan a migration for a skill that drops an output field.",
-    "accept_zh": "规划版本升级、兼容迁移与回滚",
-    "reject": "Write two exchange growth bullets from these verified facts.",
-    "route_instead": "crypto-resume-writer"
+    "accept": "A canary breaks an existing output field. Plan recovery.",
+    "accept_zh": "灰度发布破坏原有字段，怎么回滚？",
+    "expected": "Halt rollout and verify a compatible recovery reference.",
+    "boundary": "The prior reference is missing.",
+    "boundary_expected": "Stop and locate a verified recovery point.",
+    "reject": "CV says May, site says June. Which start is supported?",
+    "reject_zh": "简历五月入职，官网写六月，核对时间。",
+    "route_instead": "career-consistency-auditor",
+    "sha256": "b40a714b0316114cf2834837b0aabe460061855fe8d4be1ef8634b2009bbf963"
   }
 ]

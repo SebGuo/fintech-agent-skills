@@ -55,3 +55,5 @@
 ## 测试与反馈
 
 在仓库根目录运行 `python3 tests/check.py`，使用 Python 3.9 或以上版本。脚本检查结构、相对链接和用例一致性。实际触发效果需在独立会话中逐条测试。欢迎用脱敏样例[报告问题](https://github.com/SebGuo/fintech-agent-skills/issues/new)。
+
+[配对评测说明](tests/USAGE.md) · 含中英文测试、边界案例及版本校验。

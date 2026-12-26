@@ -59,3 +59,5 @@ For a CV review, start with **Career Evidence Register**, then **Crypto to Finte
 Run `python3 tests/check.py` from the repository root with Python 3.9+. It checks structure, local Markdown targets and fixture consistency. To measure routing, run each prompt in a clean session and compare the selected skill with the expected one. The script does not invoke a model.
 
 Found a failure? Open a [GitHub issue](https://github.com/SebGuo/fintech-agent-skills/issues/new) with a synthetic prompt, expected result and actual result. Remove personal and employer data first.
+
+[Paired evaluation guide](tests/USAGE.md) · Includes bilingual prompts, boundary cases and release checksums.
