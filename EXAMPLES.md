@@ -32,3 +32,7 @@ Keep the asset type and ownership visible. Do not claim payment launches, engine
 Both pass 2/3 matched cases. A ties, B regresses and C improves. D is unpaired. Hold the minor release, restore the required field or prepare a breaking migration, inspect B and rerun D.
 
 同样的通过率可能掩盖回归。跳过的样本不能当作通过。
+
+> [!TIP]
+> **Need to repeat this with your own data?**  
+> [Compare seven Pro tools and prices](https://sebguo.github.io/agent-skills/#pro)
