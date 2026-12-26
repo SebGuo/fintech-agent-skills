@@ -1,6 +1,8 @@
 # 金融科技求职与智能体技能库
 
-[English](README.md) · [完整示例](EXAMPLES.md) · [测试用例](tests/routes.json)
+[English](README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
+
+[完整示例](EXAMPLES.md) · [测试用例](tests/routes.json) · [趋势看板](https://sebguo.github.io/agent-skills/trends/) · [llms.txt](llms.txt) · [Skill Trends](tools/trends.md)
 
 [Sebastian Guo](https://sebguo.github.io/zh/) 编写 · [技能目录与示例](https://sebguo.github.io/agent-skills/) · [LinkedIn](https://www.linkedin.com/in/sebastian-guo/)
 

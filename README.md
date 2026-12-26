@@ -1,6 +1,8 @@
 # Fintech Agent Skills
 
-[简体中文](README.zh-CN.md) · [Worked examples](EXAMPLES.md) · [Routing cases](tests/routes.json)
+[English](README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
+
+[Worked examples](EXAMPLES.md) · [Routing cases](tests/routes.json) · [Trend dashboard](https://sebguo.github.io/agent-skills/trends/) · [llms.txt](llms.txt) · [Skill Trends](tools/trends.md)
 
 By [Sebastian Guo](https://sebguo.github.io/profile/) · [Skill guide](https://sebguo.github.io/agent-skills/) · [LinkedIn](https://www.linkedin.com/in/sebastian-guo/)
 
