@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
+> [!TIP]
+> **[무료 예시 보기](EXAMPLES.md) · [유료 도구 7개 비교](https://sebguo.github.io/agent-skills/#pro)**  
+> [이력서 버전 비교 · US$14.99](https://www.agensi.io/skills/evidence-first-resume-pro?utm_source=gh_fintechagentskills_4)
+
 8개 분야에서 필요한 작업을 선택하세요. 링크는 영어 원문으로 연결되며 예시에는 가상 데이터를 사용합니다.
 
 [추세 대시보드](https://sebguo.github.io/agent-skills/trends/) · [Sebastian Guo](https://sebguo.github.io/)
