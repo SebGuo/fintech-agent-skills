@@ -45,6 +45,9 @@ Pro packages are distributed separately. They should save time on repeated tasks
 - $10.99 · [Score evidence gaps and retest interview answers](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/fintech-hiring-manager-review-pro&utm_source=github)
 - $19.99 · [Reconcile paid activation and cost per payer by channel](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/exchange-business-analytics-pro&utm_source=github)
 - $19.99 · [Separate audience mix from conversion changes in a CSV](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/growth-autopsy-pro&utm_source=github)
+- $14.99 · [Build a case study from cleared project claims](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/caseforge-pro&utm_source=github)
+- $19.99 · [Check multilingual page snapshots for missing return links](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/search-passport-pro&utm_source=github)
+- $24.99 · [Compare paired skill tests and flag critical regressions](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/skill-stress-test-pro&utm_source=github)
 
 [Fintech Career Kit](https://www.agensi.io/bundles/fintech-career-kit) · Resume and interview practice together for $19.99.
 
