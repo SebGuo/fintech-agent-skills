@@ -4,6 +4,17 @@
 
 16 项独立技能，覆盖简历证据核查、交易所经验表达、作品集审查和技能开发。可以只选一项使用。
 
+## 按需获取独立技能包
+
+| 技能包 | 数量 | 先试一个问题 |
+|---|---:|---|
+| [Resume Receipts](https://github.com/SebGuo/resume-receipts/blob/main/README.zh-CN.md) | 5 | 简历上的每个数字，你都能解释清楚吗？ |
+| [Web3 to Fintech](https://github.com/SebGuo/web3-to-fintech/blob/main/README.zh-CN.md) | 4 | 80 人交易，有多少人真正付了手续费？ |
+| [Portfolio Preflight](https://github.com/SebGuo/portfolio-preflight/blob/main/README.zh-CN.md) | 2 | 构建通过了，招聘方看到的是哪一版？ |
+| [Skill Stress Test](https://github.com/SebGuo/skill-stress-test/blob/main/README.zh-CN.md) | 5 | 两个版本都拿了 80%，该发布哪个？ |
+
+原版完整套装保留在下方。已安装全套的用户无需重复安装。
+
 **示例**　200 人注册，80 人交易，60 人支付手续费。能写成 40% 付费激活吗？
 
 以全部注册者为分母，首次交易率为 40%，付费交易者占比为 30%。如果有资格限制，需要另列合资格人数。

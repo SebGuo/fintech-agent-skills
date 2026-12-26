@@ -4,6 +4,17 @@
 
 16 lightweight agent skills for fintech candidates and people building AI workflows. Check an acquisition claim, turn exchange work into a payments CV, or test whether an agent respects a draft-only request.
 
+## Pick a standalone collection
+
+| Collection | Skills | Start here |
+|---|---:|---|
+| [Resume Receipts](https://github.com/SebGuo/resume-receipts) | 5 | Can you defend every number on your CV? |
+| [Web3 to Fintech](https://github.com/SebGuo/web3-to-fintech) | 4 | 80 people traded. How many paid? |
+| [Portfolio Preflight](https://github.com/SebGuo/portfolio-preflight) | 2 | The build passed. What did the recruiter see? |
+| [Skill Stress Test](https://github.com/SebGuo/skill-stress-test) | 5 | Both agents scored 80%. Which one would you ship? |
+
+The original bundle remains available below. If you already installed all 16 skills, skip the individual installs.
+
 **Try one question** → “Of 200 registrations, 80 traded and 60 paid fees. Can I claim 40% paid activation?”
 
 [Exchange Business Metrics](skills/exchange-business-metrics/SKILL.md) separates first trades (40%) from fee-paying traders (30% of registrations). If the eligible population differs, report its denominator separately.
