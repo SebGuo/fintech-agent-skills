@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
+> [!TIP]
+> **[免费查看案例](EXAMPLES.md) · [对比七款付费工具](https://sebguo.github.io/agent-skills/#pro)**  
+> 需要反复核对不同岗位的简历？[查看 Evidence-First Resume Pro · $14.99](https://www.agensi.io/skills/evidence-first-resume-pro?utm_source=gh_fintechagentskills_1)
+
 [完整示例](EXAMPLES.md) · [测试用例](tests/routes.json) · [趋势看板](https://sebguo.github.io/agent-skills/trends/) · [llms.txt](llms.txt) · [Skill Trends](tools/trends.md)
 
 [Sebastian Guo](https://sebguo.github.io/zh/) 编写 · [技能目录与示例](https://sebguo.github.io/agent-skills/) · [LinkedIn](https://www.linkedin.com/in/sebastian-guo/)
