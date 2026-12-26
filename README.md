@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
+> [!TIP]
+> **[Try a free example](EXAMPLES.md) · [Compare all 7 Pro tools](https://sebguo.github.io/agent-skills/#pro)**  
+> Working on a job application? [Trace CV claims · $14.99](https://www.agensi.io/skills/evidence-first-resume-pro?utm_source=gh_fintechagentskills_0) or [practise an interview · $10.99](https://www.agensi.io/skills/fintech-hiring-manager-review-pro?utm_source=gh_main).
+
 [Worked examples](EXAMPLES.md) · [Routing cases](tests/routes.json) · [Trend dashboard](https://sebguo.github.io/agent-skills/trends/) · [llms.txt](llms.txt) · [Skill Trends](tools/trends.md)
 
 By [Sebastian Guo](https://sebguo.github.io/profile/) · [Skill guide](https://sebguo.github.io/agent-skills/) · [LinkedIn](https://www.linkedin.com/in/sebastian-guo/)
