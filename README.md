@@ -27,6 +27,19 @@ The [inventory](collections.json) counts each skill once. Choose the bundle or t
 
 [Exchange Business Metrics](skills/exchange-business-metrics/SKILL.md) separates first trades (40%) from fee-paying traders (30% of registrations). If the eligible population differs, report its denominator separately.
 
+## Optional Agensi tools
+
+- [Check one CV claim for free](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/career-evidence-checker&utm_source=github)
+- [Translate a Web3 bullet for free](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/crypto-to-fintech-translator&utm_source=github)
+- [Build an evidence-backed CV](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/evidence-first-resume-pro&utm_source=github) (paid)
+- [Practice a fintech interview](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/fintech-hiring-manager-review-pro&utm_source=github) (paid)
+- [Audit exchange acquisition costs](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/exchange-business-analytics-pro&utm_source=github) (paid)
+- [Diagnose a conversion drop](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/growth-autopsy-pro&utm_source=github) (paid)
+
+[Fintech Career Kit](https://www.agensi.io/bundles/fintech-career-kit) combines resume review and interview practice.
+
+I may earn a commission if you sign up through these skill links and make a qualifying purchase. The GitHub collections remain free.
+
 ## Use one skill
 
 1. Open a skill below and review its instructions. Copy its folder into a skill directory supported by your agent, such as `.agents/skills/` for a Codex project or `.claude/skills/` for a Claude Code project.
