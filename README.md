@@ -29,16 +29,20 @@ The [inventory](collections.json) counts each skill once. Choose the bundle or t
 
 ## Optional Agensi tools
 
-- [Check one CV claim for free](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/career-evidence-checker&utm_source=github)
-- [Translate a Web3 bullet for free](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/crypto-to-fintech-translator&utm_source=github)
-- [Build an evidence-backed CV](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/evidence-first-resume-pro&utm_source=github) (paid)
-- [Practice a fintech interview](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/fintech-hiring-manager-review-pro&utm_source=github) (paid)
-- [Audit exchange acquisition costs](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/exchange-business-analytics-pro&utm_source=github) (paid)
-- [Diagnose a conversion drop](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/growth-autopsy-pro&utm_source=github) (paid)
+**Start free.** All 34 instructions here are usable without a purchase. [Try the conversion mix calculator](https://sebguo.github.io/agent-skills/#conversion-drop) in your browser.
 
-[Fintech Career Kit](https://www.agensi.io/bundles/fintech-career-kit) combines resume review and interview practice.
+**When Pro helps.** Choose it for repeat work with your own inputs. The paid editions add a local CSV workflow, an Excel input template and worked reports. The core methods are public.
 
-I may earn a commission if you sign up through these skill links and make a qualifying purchase. The GitHub collections remain free.
+- Free · [Check a single CV claim](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/career-evidence-checker&utm_source=github)
+- Free · [Translate a Web3 bullet for a payments role](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/crypto-to-fintech-translator&utm_source=github)
+- $14.99 · [Trace CV claims to sources and compare role versions](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/evidence-first-resume-pro&utm_source=github)
+- $10.99 · [Score evidence gaps and retest interview answers](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/fintech-hiring-manager-review-pro&utm_source=github)
+- $19.99 · [Reconcile paid activation and cost per payer by channel](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/exchange-business-analytics-pro&utm_source=github)
+- $19.99 · [Separate audience mix from conversion changes in a CSV](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/growth-autopsy-pro&utm_source=github)
+
+[Fintech Career Kit](https://www.agensi.io/bundles/fintech-career-kit) · Resume and interview practice together for $19.99.
+
+I may earn a commission if you sign up through a skill link and make a qualifying purchase.
 
 ## Use one skill
 
