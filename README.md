@@ -27,6 +27,12 @@ The [inventory](collections.json) counts each skill once. Choose the bundle or t
 
 [Exchange Business Metrics](skills/exchange-business-metrics/SKILL.md) separates first trades (40%) from fee-paying traders (30% of registrations). If the eligible population differs, report its denominator separately.
 
+## Free and Pro release policy
+
+The 34 public skills work on their own. Keep the instructions, a usable example and the verification steps available without a purchase or account. Existing licenses continue to apply.
+
+Pro packages are distributed separately. They should save time on repeated tasks through executable workflows, input checks and exportable results. A renamed prompt alone does not qualify. Before release, test a worked example and a failure case, describe any network access and keep buyer-only code, archives and customer data out of public commits. Product links belong in documentation, never inside instructions that an agent runs.
+
 ## Optional Agensi tools
 
 **Start free.** All 34 instructions here are usable without a purchase. [Try the conversion mix calculator](https://sebguo.github.io/agent-skills/#conversion-drop) in your browser.
