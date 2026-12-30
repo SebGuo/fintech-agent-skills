@@ -177,7 +177,7 @@
     "reject": "A canary breaks an existing output field. Plan recovery.",
     "reject_zh": "灰度发布破坏原有字段，怎么回滚？",
     "route_instead": "agent-skill-lifecycle-manager",
-    "sha256": "d2e6ef80c072e73a86da55d58548f8267c44c12854d5770f145e07e14ab799b7"
+    "sha256": "5367822155b67fab36f7db1e343c59587b91d0167e8d8f72179e546e623c6139"
   },
   {
     "skill": "agent-skill-lifecycle-manager",
@@ -273,7 +273,7 @@
     "reject": "A team chose a shared download page over separate regional pages. No conversion data. Write a case.",
     "reject_zh": "团队选择统一下载页，缺少转化数据，怎么写案例？",
     "route_instead": "caseforge",
-    "sha256": "f01d7d97cf3faa48e8df1391f0b1d6b3996fbec4b5e178247de965f16e597dae"
+    "sha256": "3a233140d81e8bf58adfe212f8b65c75595f486cae143e8e707e62a9e08710df"
   },
   {
     "skill": "caseforge",
@@ -285,7 +285,7 @@
     "reject": "Two regions convert 1/2 and 9/98. Specify the total conversion tile.",
     "reject_zh": "两个区域转化分别为 1/2 和 9/98，总转化卡片是多少？",
     "route_instead": "dashboard-foundry",
-    "sha256": "1b3acad2685e0afa0cd23e342fd53ca88055ddebf8e273858564ea332d23f1f7"
+    "sha256": "5b57185b9170ee0a1341ceb360c3cc4e8cfa7de1d21d1ef4b083bd0f6c964dec"
   },
   {
     "skill": "dashboard-foundry",
